@@ -26,22 +26,8 @@ nav .logo img {
     height: 40px;
 }
 
-nav .login-btn-container {
+nav .btn-container {
     display: flex;
-}
-
-nav .login-btn {
-    background-color: #2e6aea;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    color: white;
-    transition: background-color 0.3s ease;
-}
-
-nav .login-btn:hover {
-    background-color: #2980B9;
 }
 
 .main-content {
@@ -492,3 +478,4 @@ html.dark {
 @media (max-width:560px){ 
     .footer-inner{ grid-template-columns:1fr; } 
 }
+
